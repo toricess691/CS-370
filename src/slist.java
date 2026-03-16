@@ -27,7 +27,7 @@ public class slist extends llist
         return 0;
     }
 
-    public void replace(user element, int pos)
+    public void replace(user1 element, int pos)
     {
         if (pos < 1 || pos > Count)
         {

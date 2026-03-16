@@ -1,4 +1,4 @@
-public admin extends user
+public admin extends user1
 {
     public admin()
     {

@@ -49,14 +49,14 @@ public class hTable
 
         while (fileScanner.hasNextLine()) // Read until the end of the file
         {
-            user tempUser = new user(); // Create a temporary user object to hold the data
+            user1 tempUser = new user1(); // Create a temporary user object to hold the data
             userID = 
             
         }
     }
 
     // adds the element and returns the slot number
-    public int add(user newUser)
+    public int add(user1 newUser)
     {
         int slot = hash(newUser.getUserID()); // Get the slot number using the hash function
         mTable[slot].add(newUser); // Add the user to the linked list at the computed slot
@@ -64,10 +64,10 @@ public class hTable
     }
 
     // finds the element based on the string key and returns it
-    public user find(int skey)
+    public user1 find(int skey)
     {
         int slot = hash(skey); // hash with skey
-        user sUser; // this is the element to look for in slist
+        user1 sUser; // this is the element to look for in slist
         sUser.setUserID(skey); // initialize selement with just the skey (call setkey)
         int loc = table[slot].search(sUser); // call slist's search with selement which returns the location.
         if(loc == 0) // return the found element from here or a blank element
@@ -84,7 +84,7 @@ public class hTable
     public int deleteIt(int skey)
     {
         int slot = hash(skey); // hash with skey
-        user sUser; // this is the element to look for in slist
+        user1 sUser; // this is the element to look for in slist
         sUser.setUserID(skey); // initialize sUser with just the skey
         int loc = table[slot].search(sUser); // call slist's search which gives you the location I and then call deleteIth
         if(loc == 0) // return the slot number or -1

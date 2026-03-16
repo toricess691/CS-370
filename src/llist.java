@@ -1,9 +1,9 @@
 public class Node
 {
-    public user Elem;
+    public user1 Elem;
     public Node Next;
 
-    public Node(user elem)
+    public Node(user1 elem)
     {
         Elem = elem;
         Next = null;
@@ -53,7 +53,7 @@ public class llist
         System.out.println("]");
     }
 
-    public void addRear(user newUser)
+    public void addRear(user1 newUser)
     {
         Node temp = new Node(newUser);
 
@@ -71,7 +71,7 @@ public class llist
         Count++;
     }
 
-    public void addFront(user newUser)
+    public void addFront(user1 newUser)
     {
         Node temp = new Node(newUser);
 
@@ -96,7 +96,7 @@ public class llist
             throw new RuntimeException("Underflow");
         }
 
-        user oldUser = Front.Elem;
+        user1 oldUser = Front.Elem;
         Front = Front.Next;
 
         Count--;
@@ -109,14 +109,14 @@ public class llist
         return oldUser;
     }
 
-    public user deleteRear()
+    public user1 deleteRear()
     {
         if (isEmpty())
         {
             throw new RuntimeException("Underflow");
         }
 
-        user oldUser = Rear.Elem;
+        user1 oldUser = Rear.Elem;
 
         if (Front == Rear)
         {
@@ -198,7 +198,7 @@ public class llist
         }
     }
 
-    public void insertIth(int i, user newUser)
+    public void insertIth(int i, user1 newUser)
     {
         if (i < 1 || i > Count + 1)
         {
