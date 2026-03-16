@@ -1,0 +1,9 @@
+To grow off of User.java we must set rules to the user roles
+
+Enum userRole
+{
+    Admin, // cannot create reviews, only moderates.
+    Student, // can create reviews.
+    Guest, // can only view reviews; limited access.
+
+}
